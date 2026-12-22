@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/mibadd/belajarpas:latest
-          imagePullPolicy: Always
+          image: ghcr.io/mibadd/belajarpas:e9361a08636d2d3bbe7f8d46bf96ba7e263eb7c6
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
           readinessProbe:
