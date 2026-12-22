@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: web
-          image: belajarpas:2
-          imagePullPolicy: IfNotPresent
+          image: ghcr.io/mibadd/belajarpas:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3000
           readinessProbe:
